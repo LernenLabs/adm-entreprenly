@@ -106,3 +106,4 @@ URL de la documentación del Backend (Swagger UI): https://adm-entreprenly-backe
 
 - [Video About the Product – Entreprenly](https://youtu.be/wMYRZ2yeuY4?si=XyZc2NLiUBcHmeyU)
 - [Video About the Team – Lernen Labs](https://youtu.be/FGsorqoEgyg)
+- [ Video App Validation TB2](https://youtu.be/we8-5CimAjA)
