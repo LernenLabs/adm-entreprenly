@@ -542,6 +542,10 @@ local function latex_table(tbl, widths)
     -- longtable ya deja aire alrededor; tabular hay que separarlo a mano y
     -- sacarlo de la sangria del parrafo.
     out[#out + 1] = '\\par\\vspace{\\bigskipamount}\\noindent'
+  else
+    -- Una fila de longtable es indivisible. El interlineado sencillo deja
+    -- espacio para las filas extensas y su encabezado en la misma pagina.
+    out[#out + 1] = '\\begingroup\\singlespacing'
   end
 
   out[#out + 1] = '\\begin{' .. environment .. '}{' .. table.concat(specs) .. '}'
@@ -566,6 +570,8 @@ local function latex_table(tbl, widths)
 
   if environment == 'tabular' then
     out[#out + 1] = '\\par\\vspace{\\bigskipamount}'
+  else
+    out[#out + 1] = '\\endgroup'
   end
 
   return pandoc.RawBlock('latex', table.concat(out, '\n'))
@@ -641,8 +647,8 @@ end
 
 -- Los rotulos del tipo "Segmento 2: Clientes Finales" quedaban al pie de una
 -- pagina y su figura pasaba a la siguiente, y los pies "Figura N: ..." caian en
--- la pagina de despues de su imagen. \nopagebreak entre ambos obliga a que
--- viajen juntos.
+-- la pagina de despues de su imagen. Se prefiere mantenerlos juntos cuando
+-- hay espacio, pero se permite un salto si el conjunto no cabe.
 local function is_image_block(block)
   if block.t ~= 'Para' and block.t ~= 'Plain' then
     return false
@@ -688,7 +694,13 @@ local function center_image_block(block)
   local content = { pandoc.RawInline('latex', '\\noindent\\hfill{}') }
 
   for _, inline in ipairs(block.content) do
-    content[#content + 1] = inline
+    if inline.t == 'Image' then
+      content[#content + 1] = pandoc.RawInline('latex', '\\adjustbox{max totalheight=.78\\textheight}{')
+      content[#content + 1] = inline
+      content[#content + 1] = pandoc.RawInline('latex', '}')
+    else
+      content[#content + 1] = inline
+    end
   end
 
   content[#content + 1] = pandoc.RawInline('latex', '\\hfill\\mbox{}')
@@ -712,7 +724,7 @@ local function center_images_and_keep_labels(blocks)
     out[#out + 1] = figure and center_image_block(block) or block
 
     if before_figure or before_caption then
-      out[#out + 1] = pandoc.RawBlock('latex', '\\nopagebreak')
+      out[#out + 1] = pandoc.RawBlock('latex', '\\nopagebreak[2]')
     end
   end
 

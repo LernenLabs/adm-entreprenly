@@ -1,10 +1,10 @@
 # Anexos
 
-En esta sección se reúnen los enlaces y artefactos complementarios del AV1 y de la preparación del TB1 de **Entreprenly**, con el propósito de facilitar su ubicación, revisión y trazabilidad en el curso Aplicaciones para Dispositivos Móviles. Los anexos conservan las referencias del AV1 e incorporan los proyectos y artefactos utilizados en el Sprint 1.
+Esta sección reúne las evidencias de las cuatro entregas de **Entreprenly**. Los anexos incluyen el informe, los artefactos de diseño y planificación, los repositorios, los servicios desplegados y los videos finales del TB2.
 
 ## Anexo A — Repositorio del Project Report
 
-Repositorio utilizado por Lernen Labs para la elaboración colaborativa del informe y el registro de contribuciones del AV1:
+Repositorio utilizado por Lernen Labs para la elaboración colaborativa del informe y el registro de contribuciones del AV1 al TB2:
 
 Enlace: https://github.com/LernenLabs/adm-entreprenly
 
@@ -89,12 +89,12 @@ El tablero contiene el Product Backlog descrito en la sección 2.4.3, el Sprint 
 **Sprint 2:** 30 HUs y 73 story points, distribuidos entre Profile e Inicio, Inventory, Chatbot, Subscription y Sales con backend. Las historias se registran en estado To Do.
 
 <p align="center">
-  <img src="images/capitulo2/sprint-backlog-3-miro.png" alt="Sprint Backlog 3 en Miro con las 21 HUs planificadas" width="800"/>
+  <img src="images/capitulo2/sprint-backlog-3-miro.png" alt="Sprint Backlog 3 en Miro con las 21 HUs planificadas" width="535"/>
 </p>
 
 **Sprint 3:** 21 HUs y 57 story points, distribuidos entre Inicio, soporte y navegación, Inventory, Chatbot, Subscription y backend. Las historias se registran en estado To Do.
 
-## Anexo K — Productos desplegados en producción
+## Anexo K — Servicios desplegados y aplicaciones de prueba
 
 URL de la Landing Page: https://lernenlabs.github.io/adm-entreprenly-landing/
 
@@ -102,8 +102,10 @@ URL del Backend: https://adm-entreprenly-backend.onrender.com
 
 URL de la documentación del Backend (Swagger UI): https://adm-entreprenly-backend.onrender.com/swagger-ui.html
 
-## Anexo L — Videos de la entrega AV2
+Las compilaciones de prueba son [Entreprenly v1.1.4 (6)](https://console.firebase.google.com/project/entreprenly-4c163/appdistribution/app/android:online.entreprenly.app/releases/2c498uee7cn0o) y [Entreprenly Compras v1.0.4 (5)](https://console.firebase.google.com/project/entreprenly-4c163/appdistribution/app/android:online.entreprenly.compras/releases/4a5n0ij3kp2n8). Para las cuentas invitadas, Firebase ofrece acceso a [Entreprenly](https://appdistribution.firebase.google.com/testerapps/1:237681864803:android:90a8753545eef3327ec856/releases/2c498uee7cn0o) y [Entreprenly Compras](https://appdistribution.firebase.google.com/testerapps/1:237681864803:android:ddd3f58ae6602c667ec856/releases/4a5n0ij3kp2n8). La sección [4.2.3.8 Software Deployment Evidence](capitulo-4.md#4238-software-deployment-evidence-for-sprint-review) documenta la distribución.
 
-- [Video About the Product – Entreprenly](https://youtu.be/wMYRZ2yeuY4?si=XyZc2NLiUBcHmeyU)
-- [Video About the Team – Lernen Labs](https://youtu.be/FGsorqoEgyg)
-- [ Video App Validation TB2](https://youtu.be/we8-5CimAjA)
+## Anexo L — Videos finales de la entrega TB2
+
+- [About the Product de Entreprenly](https://youtu.be/NyaOmaPSD3Q)
+- [About the Team de Lernen Labs](https://www.youtube.com/watch?v=9vSLhR4D2Oo)
+- [App Validation de Entreprenly](https://youtu.be/we8-5CimAjA)

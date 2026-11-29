@@ -1,5 +1,5 @@
 # Video About the Product
 
-Este video presenta **Entreprenly** en el marco de la entrega AV2.
+Este video presenta **Entreprenly** en la entrega final TB2.
 
-**Enlace al video** · [About the Product – Entreprenly](https://youtu.be/wMYRZ2yeuY4?si=XyZc2NLiUBcHmeyU)
+[Ver About the Product de Entreprenly](https://youtu.be/NyaOmaPSD3Q)
