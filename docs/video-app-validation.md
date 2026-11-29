@@ -1,19 +1,7 @@
 # Video App Validation
 
-En esta sección se presenta el video de validación de la aplicación móvil **Entreprenly**, donde se realiza un recorrido completo por las funcionalidades implementadas y se verifica que cumplen con las historias de usuario planteadas en el alcance de esta entrega.
+El video final del TB2 documenta el recorrido de un pedido por WhatsApp entre **Entreprenly Compras** (Flutter) y **Entreprenly** (Android para comerciantes). El recorrido permite revisar la preparación del pedido desde el cliente y su atención por el comercio.
 
-En el video se muestran los siguientes módulos (bounded contexts):
+[Ver el video App Validation del TB2](https://youtu.be/we8-5CimAjA)
 
-- **Profile & Auth:** registro, inicio de sesión, validación de credenciales y edición del perfil del negocio.
-- **Inventory:** registro, edición y eliminación de productos, búsqueda y alertas de stock bajo.
-- **Sales:** registro de ventas con cálculo automático del total, descuento del stock e historial de ventas.
-- **Chatbot:** vinculación de WhatsApp, configuración de respuestas automáticas y atención de mensajes de clientes.
-- **Subscription:** visualización de planes disponibles y cambio de plan.
-
-**Enlace al video:** [Video App Validation – Entreprenly](https://youtu.be/WY-XirxHxoE?si=eWKP0wlKVMk9wBJ9)
-
-**Duración:** [18:39] minutos
-
-<p align="center">
-    <img src="images/video-app-validation/captura-video-validation.png" alt="Captura del video App Validation" width="600"/>
-</p>
+La evidencia del pedido directo por API y de la actualización de ventas e inventario se detalla en las secciones [4.2.3.5 Testing Suite Evidence](capitulo-4.md#4235-testing-suite-evidence-for-sprint-review) y [4.2.3.6 Execution Evidence](capitulo-4.md#4236-execution-evidence-for-sprint-review).

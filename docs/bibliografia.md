@@ -51,6 +51,14 @@
 - Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide*. https://scrumguides.org/scrum-guide.html
 - World Wide Web Consortium. (s. f.). *How to meet WCAG 2.2: Quick reference*. https://www.w3.org/WAI/WCAG22/quickref/
 
+## Referencias técnicas del TB2
+
+- Firebase. (s. f.). *Distribute Android apps to testers using the Firebase console*. https://firebase.google.com/docs/app-distribution/android/distribute-console
+- Flutter. (s. f.). *Testing Flutter apps*. https://docs.flutter.dev/testing/overview
+- Lernen Labs. (2026). *Entreprenly Compras* [Código fuente y pruebas]. GitHub. https://github.com/LernenLabs/adm-entreprenly-flutter
+- Lernen Labs. (2026). *Entreprenly: API REST* [Documentación OpenAPI]. https://adm-entreprenly-backend.onrender.com/swagger-ui/index.html
+- Lernen Labs. (2026). *Entreprenly: panel Android para comerciantes* [Código fuente y pruebas]. GitHub. https://github.com/LernenLabs/adm-entreprenly-frontend
+
 <!-- pdf:only
 ::: {#refs}
 :::

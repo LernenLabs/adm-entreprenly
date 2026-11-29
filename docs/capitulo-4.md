@@ -235,7 +235,7 @@ Además de las convenciones de Kotlin, el equipo sigue las **Compose API guideli
 
 Las convenciones aplicadas son las siguientes:
 
-- Las funciones **@Composable** que emiten UI se nombran en **PascalCase** como sustantivos: `OrderDetailScreen`, `ProductCard`.
+- Las funciones `@Composable` que emiten UI se nombran en **PascalCase** como sustantivos: `OrderDetailScreen`, `ProductCard`.
 - Las pantallas siguen el patrón `[Feature]Screen` y sus ViewModels el patrón `[Feature]ViewModel`.
 - Cada Composable recibe un parámetro `modifier: Modifier = Modifier` como primer parámetro opcional, y el estado se eleva al ViewModel (_state hoisting_).
 - Los colores, la tipografía y los espaciados se toman del tema de **Material 3**, en coherencia con las Style Guidelines del capítulo III.
@@ -1148,7 +1148,7 @@ La documentación de los controladores permite identificar las operaciones dispo
 Despliegues reutilizados y verificados:
 
 - Backend: https://adm-entreprenly-backend.onrender.com/swagger-ui/index.html responde con la documentación de servicios.
-- Landing: https://lernenlabs.github.io/adm-entreprenly-landing/ restructuración y reorganización del diseño y la arquitectura de la información
+- Landing Page con diseño y arquitectura de la información actualizados. [Abrir el sitio desplegado](https://lernenlabs.github.io/adm-entreprenly-landing/).
 - Flujo: servicio Docker en Render con variables de 4.1.4; abrir primero Swagger en nube y luego validar endpoints de Inventory del Sprint 2.
 
 <p align="center">
@@ -1156,7 +1156,7 @@ Despliegues reutilizados y verificados:
 </p>
 
 
-Figura : Landing desplegada con diseño renivada.
+**Figura.** Landing Page desplegada con el diseño actualizado.
 
 
 #### 4.2.2.9 Team Collaboration Insights during Sprint
@@ -1173,6 +1173,110 @@ Las capturas de **GitHub Insights** muestran la actividad acumulada del reposito
   <img src="images/readme/contribuciones_av2_p2.png" alt="Commits acumulados por integrante en el repositorio del informe" width="800"/>
 </p>
 
+
+### 4.2.3. Sprint 3
+
+El Sprint 3 se presenta en el TB2 de noviembre de 2026. El incremento conecta la app Flutter del cliente con el catálogo y los pedidos administrados desde el panel Android del comercio. La revisión consolida también la evidencia de WhatsApp, inventario, suscripciones y la publicación de los componentes del producto.
+
+#### 4.2.3.1. Sprint Planning 3
+
+El objetivo fue permitir que un cliente consulte el catálogo del comercio, arme un pedido de varios productos y consulte su estado. El comerciante debía poder revisarlo y, una vez verificado el pago, registrar la venta con el descuento correspondiente de inventario. Para el cierre se consideraron los recorridos del cliente y del comerciante, contratos de la API y evidencias de despliegue.
+
+El [tablero de Miro](https://miro.com/app/board/uXjVEel-fbI=/) y el Anexo J documentan el alcance planificado. La revisión de código, pruebas y ejecución sustenta lo que se pudo comprobar al cierre.
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+| Integrante | Contexto o responsabilidad | Evidencia |
+| --- | --- | --- |
+| Chavez Carrasco, Lionel Abraham | Profile, Inicio e integración entre Compras, IAM y el panel del comercio | [Pedidos de Compras](https://github.com/LernenLabs/adm-entreprenly-backend/pull/47), [venta e inventario](https://github.com/LernenLabs/adm-entreprenly-backend/pull/49) y [datos de contacto](https://github.com/LernenLabs/adm-entreprenly-backend/pull/51) |
+| Palma De Los Santos, Elynor Mikela | Chatbot, pedidos de WhatsApp y evidencia de validación | [Pedidos de WhatsApp con varias líneas](https://github.com/LernenLabs/adm-entreprenly-backend/pull/44) y [video final de validación](https://youtu.be/we8-5CimAjA) |
+| Laura Acosta, Victor Jhosef | Inventory y publicación del catálogo del comercio para Compras | [Catálogo con fotos y disponibilidad](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/15) y [lectura de códigos en inventario](https://github.com/LernenLabs/adm-entreprenly-frontend/pull/54) |
+| Villon Amez, Enrique Manuel | Subscription, términos en Android y documentación de servicios | [Términos en Android](https://github.com/LernenLabs/adm-entreprenly-frontend/commit/8c221db) y [evidencia de Swagger en Render](https://github.com/LernenLabs/adm-entreprenly/commit/554b55f) |
+| Gonza Morales, Anderson | Sales y reglas de cantidad, total y caja diaria incorporadas a la base del producto | [Cantidades y subtotales en el carrito](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/9) y [caja diaria por medio de pago](https://github.com/LernenLabs/adm-entreprenly-backend/commit/a1c621c) |
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El Product Backlog y la captura de Miro registran **21 historias y 57 story points** para el Sprint 3. La asignación siguiente conserva los identificadores y estimaciones del capítulo II.
+
+| Área | Historias planificadas | Historias | Story points |
+| --- | --- | ---: | ---: |
+| Inventory | US-10 | 1 | 3 |
+| Subscription | US-26, US-27 | 2 | 4 |
+| Inicio, soporte y navegación | US-73, US-74, US-76, US-77, US-78, US-79, US-80, US-82, US-83 | 9 | 16 |
+| Pedidos, ventas y validación de pagos | US-48, US-49, US-50, US-51, US-52 (Elynor Palma), US-54, US-55 (Anderson Gonza) | 7 | 24 |
+| Autenticación y despliegue del backend | US-91, US-92 | 2 | 10 |
+| **Total** | | **21** | **57** |
+
+La captura del Anexo J registra la planificación inicial en Miro. Durante la validación del TB2, el equipo revisó la cancelación por expiración del pago (US-51), la descarga del historial de suscripción (US-27) y el recorrido de soporte. Este último incluyó abrir el centro de ayuda (US-76), buscar un artículo (US-77), consultarlo (US-78), reportar un problema (US-79) y comprobar la confirmación del envío (US-80).
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+| Incremento | Comportamiento implementado | Evidencia |
+| --- | --- | --- |
+| Registro y cuenta de Compras | Aceptación de términos, registro, inicio de sesión y consulta de pedidos. La versión de distribución incorpora contacto del cliente y edición desde Cuenta. | [Flutter #22](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/22), [Backend #47](https://github.com/LernenLabs/adm-entreprenly-backend/pull/47) y [Backend #51](https://github.com/LernenLabs/adm-entreprenly-backend/pull/51) |
+| Catálogo y carrito | Consulta del catálogo del comercio, fotos y disponibilidad. El carrito permite agregar, cambiar cantidades y quitar productos antes del envío. | [Flutter #15](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/15), [Flutter #17](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/17) y [Flutter #22](https://github.com/LernenLabs/adm-entreprenly-flutter/pull/22) |
+| Pedido y estado | Compras envía un pedido de varios productos y permite consultar su estado. El panel Android permite confirmar o cancelar el pedido. | [Backend #47](https://github.com/LernenLabs/adm-entreprenly-backend/pull/47) y [Android #63](https://github.com/LernenLabs/adm-entreprenly-frontend/pull/63) |
+| Confirmación y venta | Tras verificar el pago, el comerciante selecciona el medio de pago. El backend actualiza el pedido y registra la venta y el descuento de stock en una transacción. | [Backend #49](https://github.com/LernenLabs/adm-entreprenly-backend/pull/49) |
+| WhatsApp | El procesamiento de mensajes conserva todas las líneas del pedido. Este canal tiene su propio recorrido de atención y comprobantes. | [Backend #44](https://github.com/LernenLabs/adm-entreprenly-backend/pull/44) |
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+| Componente | Pruebas y criterios revisados |
+| --- | --- |
+| Compras (Flutter) | Las 23 pruebas de la compilación v1.0.4 pasaron. Cubren registro seguido de inicio de sesión, coincidencia de contraseñas, edición de datos, carrito de varios productos, reintento del pedido y consulta de su estado. |
+| Panel del comercio (Kotlin) | Pasó la tarea `app:testDebugUnitTest`. Las pruebas de pedidos de Compras verifican que se envíe el medio de pago al confirmar y que se lean el nombre y teléfono recibidos del backend. |
+| REST API (Spring Boot) | Pasó la suite Maven. `StorefrontOrdersTest` verifica pedidos por unidad y por peso, una sola venta ante reintentos, reversión ante stock insuficiente y acceso al contacto limitado al comercio que recibe el pedido. [Cambios y pruebas del backend](https://github.com/LernenLabs/adm-entreprenly-backend/pull/51) |
+
+Las pruebas de widgets usan un cliente HTTP simulado, según el tipo de prueba descrito en la documentación de Flutter. La suite del backend comprueba los servicios con una base de datos de prueba. La validación de ambos APK juntos en un dispositivo permite comprobar además la instalación, la red y los datos del entorno que recibe el verificador.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+El video final de App Validation muestra un pedido por WhatsApp desde Flutter y su atención en Android. El enlace se conserva en el [Anexo L](anexos.md#anexo-l--videos-finales-de-la-entrega-tb2).
+
+La revisión del flujo directo de Compras sigue este recorrido:
+
+1. Crear una cuenta, aceptar los términos y entrar al catálogo del comercio.
+2. Agregar dos o más productos, revisar las cantidades y enviar el pedido.
+3. Abrir el pedido en el panel del comercio y revisar el total y los datos de contacto disponibles.
+4. Verificar el pago recibido, seleccionar el medio y confirmar. Consultar la venta en el historial y comparar las existencias con las anteriores al pedido.
+5. Volver a Mis pedidos en Compras y actualizar la vista para comprobar el estado.
+
+El caso de stock insuficiente y el reintento se sustentan en las pruebas de la sección 4.2.3.5.
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+La API publicada se puede consultar en [Swagger UI](https://adm-entreprenly-backend.onrender.com/swagger-ui/index.html) y descargar como [OpenAPI JSON](https://adm-entreprenly-backend.onrender.com/v3/api-docs).
+
+| Operación | Contrato |
+| --- | --- |
+| Consultar catálogo del comercio | `GET /api/v1/public-catalog` |
+| Registrar o autenticar al cliente | `POST /api/v1/authentication/customer-sign-up` y `POST /api/v1/authentication/customer-sign-in` |
+| Consultar o editar los datos de la cuenta | `GET /api/v1/customers/me` y `PUT /api/v1/customers/me` |
+| Enviar el pedido o consultar los pedidos propios | `POST /api/v1/customer-orders` y `GET /api/v1/customer-orders` |
+| Consultar o actualizar el pedido desde el comercio | `GET /api/v1/chat-orders/{orderId}` y `PUT /api/v1/chat-orders/{orderId}` |
+
+El envío recibe un identificador de solicitud para recuperar el pedido original si el cliente reintenta. La confirmación registra el medio de pago verificado por el comercio. El catálogo es público y las operaciones de cuenta y pedidos requieren autenticación.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+| Componente | Despliegue o distribución | Evidencia |
+| --- | --- | --- |
+| Landing Page | GitHub Pages | [Entreprenly](https://lernenlabs.github.io/adm-entreprenly-landing/) |
+| REST API | Render con PostgreSQL en Supabase | [Swagger UI](https://adm-entreprenly-backend.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://adm-entreprenly-backend.onrender.com/v3/api-docs) |
+| APK de comercio | Entreprenly Kotlin v1.1.4 (6), paquete `online.entreprenly.app` | [Compilación publicada en Firebase App Distribution](https://console.firebase.google.com/project/entreprenly-4c163/appdistribution/app/android:online.entreprenly.app/releases/2c498uee7cn0o) |
+| APK de cliente | Entreprenly Compras v1.0.4 (5), paquete `online.entreprenly.compras` | [Compilación publicada en Firebase App Distribution](https://console.firebase.google.com/project/entreprenly-4c163/appdistribution/app/android:online.entreprenly.compras/releases/4a5n0ij3kp2n8) |
+
+Las dos compilaciones figuran en Firebase App Distribution. Los verificadores acceden con la cuenta invitada a cada compilación.
+
+<p align="center">
+  <img src="images/capitulo4/deploy-swager-render-tb2.jpeg" alt="Documentación Swagger del backend de Entreprenly en Render" width="730"/>
+</p>
+
+**Figura 4.10.** Evidencia de Swagger UI en Render incorporada al informe para el TB2.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Las figuras TB2.1 y TB2.2 en [Project Report Collaboration Insights](../README.md#project-report-collaboration-insights) muestran la actividad acumulada del informe. Los commits y PR de la sección 4.2.3.2 complementan las capturas con la relación entre cada integrante y su contribución verificable en los repositorios del producto.
 
 ## 4.3. Validation Interviews
 

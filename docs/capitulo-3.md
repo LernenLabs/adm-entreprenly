@@ -513,49 +513,49 @@ Wireframes Venta(POS)
 Wireframes Lotes
 
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - lote1.png" alt="Wireflow 1 - lotes" width="800"/>
+    <img src="images/capitulo3/Wireflow - lote1.png" alt="Wireflow 1 - lotes" width="800"/>
 </p>
 
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - lote2.png" alt="Wireflow 2 - lotes" width="800"/>
+    <img src="images/capitulo3/Wireflow - lote2.png" alt="Wireflow 2 - lotes" width="800"/>
 </p>
 
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - lote3.png" alt="Wireflow 3 - lotes" width="800"/>
+    <img src="images/capitulo3/Wireflow - lote3.png" alt="Wireflow 3 - lotes" width="800"/>
 </p>
 
 Wireframes Chat y pedidos
 
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - chatbot1.png" alt="Wireframe 1 - Chatbot" width="800"/>
+    <img src="images/capitulo3/Wireflow - chatbot1.png" alt="Wireframe 1 - Chatbot" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - chatbot2.png" alt="Wireframe 2 - Chatbot" width="800"/>
+    <img src="images/capitulo3/Wireflow - chatbot2.png" alt="Wireframe 2 - Chatbot" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - chatbot3.png" alt="Wireframe 3 - Chatbot" width="800"/>
+    <img src="images/capitulo3/Wireflow - chatbot3.png" alt="Wireframe 3 - Chatbot" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - chatbot4.png" alt="Wireframe 4 - Chatbot" width="800"/>
+    <img src="images/capitulo3/Wireflow - chatbot4.png" alt="Wireframe 4 - Chatbot" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - chatbot5.png" alt="Wireframe 5 - Chatbot" width="800"/>
+    <img src="images/capitulo3/Wireflow - chatbot5.png" alt="Wireframe 5 - Chatbot" width="800"/>
 </p>
 
 
 Wireframes Suscripción
 
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - subscription1.png" alt="Wireflow 1 - subscription" width="800"/>
+    <img src="images/capitulo3/Wireflow - subscription1.png" alt="Wireflow 1 - subscription" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - subscription2.png" alt="Wireflow 2 - subscription" width="800"/>
+    <img src="images/capitulo3/Wireflow - subscription2.png" alt="Wireflow 2 - subscription" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - subscription3.png" alt="Wireflow 3 - subscription" width="800"/>
+    <img src="images/capitulo3/Wireflow - subscription3.png" alt="Wireflow 3 - subscription" width="800"/>
 </p>
 <p align="center">
-    <img src="images/capitulo3/Wireflow  - subscription4.png" alt="Wireflow 4 - subscription" width="800"/>
+    <img src="images/capitulo3/Wireflow - subscription4.png" alt="Wireflow 4 - subscription" width="800"/>
 </p>
 
 ### 3.1.4.2. Mobile Applications Wireflow Diagrams
