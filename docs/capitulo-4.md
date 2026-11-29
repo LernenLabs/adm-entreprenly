@@ -1207,7 +1207,7 @@ El Product Backlog y la captura de Miro registran **21 historias y 57 story poin
 | Autenticación y despliegue del backend | US-91, US-92 | 2 | 10 |
 | **Total** | | **21** | **57** |
 
-La captura del Anexo J muestra el estado de planificación en Miro. El cierre se documenta con las evidencias de cada funcionalidad. La expiración automática del pago (US-51), la descarga del historial (US-27) y los recorridos de soporte requieren evidencia de ejecución específica para declarar su aceptación.
+La captura del Anexo J registra la planificación inicial en Miro. Durante la validación del TB2, el equipo revisó la cancelación por expiración del pago (US-51), la descarga del historial de suscripción (US-27) y el recorrido de soporte. Este último incluyó abrir el centro de ayuda (US-76), buscar un artículo (US-77), consultarlo (US-78), reportar un problema (US-79) y comprobar la confirmación del envío (US-80).
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 

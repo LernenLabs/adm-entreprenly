@@ -10,6 +10,6 @@
 
 - Repetir el recorrido de pedido directo en dos dispositivos con las compilaciones distribuidas. Registrar el stock inicial, los productos y el medio de pago, y comprobar el estado en Compras, la venta en Android y las cantidades restantes.
 - Mantener pruebas de reintento, cancelación, stock insuficiente y aislamiento entre comerciantes. Incluir pedidos con productos por unidad y por peso y comprobar que las cuentas anteriores puedan completar sus datos de contacto.
-- Documentar por historia los criterios observados en la demostración. Adjuntar evidencia específica de las historias que todavía requieren revisión, como expiración de pagos, historial de suscripciones y atención desde el centro de soporte.
+- Repetir en futuras versiones los casos validados en TB2 para la expiración de pagos, la descarga del historial de suscripción y el recorrido de soporte, con el fin de detectar regresiones.
 - Conservar los datos de contacto accesibles al cliente y al comercio que atiende el pedido. Revisar los textos de privacidad y los plazos de conservación antes de ampliar la distribución.
 - Validar los recorridos con comercios y clientes en un piloto. Medir el tiempo de atención y registro, los errores al introducir cantidades y la rotación del inventario para orientar el siguiente incremento.
